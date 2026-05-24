@@ -8,8 +8,8 @@
     "test": "node demo.js"
   },
   "dependencies": {
-    "@langchain/openai": "^0.0.14",
-    "@langchain/core": "^0.1.0",
+    "@langchain/openai": "^1.4.7",
+    "@langchain/core": "^1.1.48",
     "dotenv": "^16.4.5"
   },
   "engines": {
