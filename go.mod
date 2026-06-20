@@ -21,7 +21,7 @@ require (
 	github.com/sashabaranov/go-openai v1.41.2
 	github.com/spf13/viper v1.18.0
 	github.com/stretchr/testify v1.11.1
-	go.mongodb.org/mongo-driver v1.17.4
+	go.mongodb.org/mongo-driver v1.17.7
 	google.golang.org/api v0.189.0
 	gopkg.in/yaml.v3 v3.0.1
 )
